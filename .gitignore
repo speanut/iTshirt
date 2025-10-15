@@ -1,0 +1,29 @@
+# Compiled binaries
+*.exe
+*.out
+*.app
+
+# Object files
+*.o
+*.obj
+*.lo
+*.la
+
+# Libraries
+*.a
+*.so
+*.dll
+
+# Build directories
+/build/
+/bin/
+/lib/
+/dist/
+
+# IDE and editor files
+*.user
+*.workspace
+*.code-workspace
+.DS_Store
+.vscode/
+.idea/
